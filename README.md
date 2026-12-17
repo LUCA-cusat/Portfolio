@@ -1,4 +1,4 @@
-# Roshen Geo Philip – Portfolio Website mtech 
+# Roshen Geo Philip – Portfolio Website 
 
 A personal portfolio built with plain **HTML5, CSS3 and vanilla JavaScript**. It has no frameworks or libraries.
 
